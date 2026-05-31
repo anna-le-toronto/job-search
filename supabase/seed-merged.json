@@ -1,0 +1,308 @@
+{
+  "source": "indeed",
+  "jobs": [
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-2a9bfe3e7b0b1ffe",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa249dwpykmq",
+      "title": "Director of Growth",
+      "company": "CSC Generation",
+      "location": "Remote US & Canada",
+      "salary_text": "$151K\u2013$178K USD",
+      "posted_at": "2026-04-18T00:00:00Z",
+      "score": {
+        "role_fit_score": 8.3,
+        "company_score": 5.6,
+        "blended_score": 7.0,
+        "decision": "apply_week",
+        "effort_level": "low",
+        "roi_level": "medium",
+        "rationale": {
+          "why_fits": [
+            "JD asks for 'challenge stagnant assumptions, push testing cadence' \u2014 you lived this when you took RiseDesk from 0.3% to 0.9% CVR via 15 photoshoots and creative-led CRO.",
+            "'Cross-functional growth across brand / merch / site / paid / demand' \u2014 mirrors your in-house Meta + Google + Pinterest + TikTok ownership at 5.9 MER.",
+            "Reports directly to Chief Growth Officer, C-suite access, 'leadership opportunities across the portfolio' \u2014 clear VP path in 18\u201324 months."
+          ],
+          "company_intel": {
+            "industry": "Omnichannel retail holding co \u00b7 acquires distressed brands & transforms via \"Genesis\" AI platform",
+            "scale": "Founded 2016 \u00b7 501\u20131,000 employees \u00b7 $1B+ revenue (JD claim) \u00b7 Merrillville, IN HQ",
+            "leadership": "Founder/CEO Justin Yoshimura \u00b7 PE/infrastructure fund\u2013backed",
+            "tagline": "\u26a0 $1B holdco across 13 brands (Sur La Table, Backcountry) \u2014 but Indeed shows 31% CEO approval, POOR interview experience, negative recommend-friend",
+            "flags": [
+              {
+                "tone": "green",
+                "text": "\u2713 Real scale: $1B+ revenue, 13 brands, fresh posting with named hiring manager, explicit Toronto-hybrid option."
+              },
+              {
+                "tone": "red",
+                "text": "\u2717 Indeed sentiment is poor: CEO approval 31% \u00b7 Interview experience rated POOR \u00b7 Salary satisfaction 0/2 \u00b7 Recommend-friend 1/4. Small samples but all directionally negative."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Strategic risk: Acquiring-distressed-retail is capital- and turnaround-intensive. Sur La Table and Z Gallerie both came out of bankruptcy."
+              }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "Chief Growth Officer",
+            "ceo_name": "Justin Yoshimura (founder, per company materials)",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Chief+Growth+Officer%22+%22CSC+Generation%22",
+            "dd_checklist": [
+              "Tenure >18 months = stable; <12 months = possible turnover flag (relevant given 31% CEO approval)",
+              "Recent LinkedIn activity confirms the role is genuinely filling",
+              "Prior holdco/portfolio-retail operator background is stronger than a pure consulting CGO",
+              "Warm-intro vectors: Rotman alumni or Bell / Greenhouse Juice connects at any of the 13 portfolio brands"
+            ]
+          },
+          "credibility": {
+            "tone": "good",
+            "note": "Clean \u2014 Posted today \u00b7 tight comp band \u00b7 named CGO \u00b7 Toronto-eligible. The posting is legitimate; questions are about the company underneath."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "CSC Generation is the AI-native holding company re-engineering omnichannel retail. We acquire iconic brands and transform them with Genesis, our operating platform combining a Data Fabric, Automation Engine, proprietary tools, and shared services to modernize operations, elevate customer experience, and expand margins. With $1B+ in revenue across 13 brands, our portfolio includes Sur La Table, Backcountry, One Kings Lane, and others that serve as real-world innovation labs.\n\nReports to: Chief Growth Officer\nLocation: US & Canada (Remote). Austin, TX or Toronto, ON (Hybrid) preferred.\n\nAbout the Role\n\nWe are hiring a Director of Growth to build the next layer of commercial leadership across CSC Generation's portfolio. You will work across brand, merchandising, site experience, customer behavior, and demand generation to identify what is limiting growth, challenge stagnant assumptions, and push cross-functional teams toward better commercial outcomes.\n\nThis is not a pure paid media, creative, or ecommerce operations role \u2014 it is a cross-functional growth leadership role for someone who can connect those functions into one commercial system. Success in the first 6\u201312 months means stronger growth hypotheses, better prioritization, higher testing velocity, and measurably better commercial decisions across the organization.\n\nThis is a lean team. You will own a lot, move fast, and make decisions with full end-to-end responsibility.\n\nWhat You'll Do\n\nGrowth Strategy and Prioritization\n- Own growth hypotheses across brand, merchandising, site experience, paid media, and customer demand.\n- Identify what is actually constraining conversion, customer acquisition, and revenue growth rather than accepting inherited assumptions.\n- Translate ambiguous growth questions into clear priorities, tests, and decisions.\n- Use data, judgment, and first-principles thinking to rank growth opportunities.\n\nTesting and Commercial Execution\n- Push a higher testing cadence across channels and functions, turning opinions into measurable experiments.\n- Partner with merchandising, buying, creative, digital, and performance marketing leaders.\n- Challenge 'we've hit the limit' thinking and raise the ambition level of teams.\n\nCross-Functional Leadership\n- Bring enough operator credibility to move teams, not just advise them.\n- Build repeatable growth playbooks that can scale across the portfolio.\n\nRequired Qualifications\n- 7+ years in growth, ecommerce, brand strategy, merchandising strategy, performance marketing, or cross-functional commercial roles.\n- Proven track record of driving growth by challenging assumptions.\n- Strong commercial instinct; ability to identify where money is being left on the table.\n- Ability to think across brand, product, site, merchandising, marketing, and customer behavior.\n- Demonstrated testing mindset with bias toward action and measurable learning.\n- Strong operator credibility; ability to influence without direct control.\n\nPreferred: Experience in home, design-led, luxury, or lifestyle ecommerce. Familiarity with performance marketing economics and incrementality thinking. Holding co / shared services / multi-brand portfolio experience. AI-native workflow habits.\n\nWhy Join: Executive Access (C-suite exposure). Leadership Opportunities Across the Portfolio. Shape Strategy at Portfolio Level across 13 brands. Comprehensive Canada benefits including RRSP match.\n\nInterview Process: Recruiter Screen \u2192 Hiring Manager Interview (CGO) \u2192 Case Discussion \u2192 Executive Interview \u2192 In-Person Interview \u2192 Reference Checks \u2192 Offer.\n\nFor Ontario candidates, this role is an existing vacancy.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-1f355ad51279a401",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aayxk9x9j299",
+      "title": "Director of Growth Marketing",
+      "company": "Alphalion",
+      "location": "Remote (global)",
+      "salary_text": "$145K\u2013$180K USD",
+      "posted_at": "2026-01-28T00:00:00Z",
+      "score": {
+        "role_fit_score": 6.9,
+        "company_score": 5.0,
+        "blended_score": 6.0,
+        "decision": "low_effort_rep",
+        "effort_level": "low",
+        "roi_level": "low",
+        "rationale": {
+          "why_fits": [
+            "'Paid + CRO + influencer + creative as one integrated system' \u2014 this IS the RiseDesk playbook (Meta/Google/Pinterest/TikTok + 120 videos/month, 50M+ views).",
+            "Health/wellness DTC is rubric-perfect industry fit.",
+            "LTV:CAC + contribution margin discipline aligns with your 392% budget scale at 5.9 MER."
+          ],
+          "company_intel": {
+            "industry": "Sports nutrition & supplements DTC",
+            "scale": "Private \u00b7 no Indeed company data (no employee count, no reviews, no CEO data)",
+            "leadership": "CMO exists (role reports to them); CEO not publicly surfaced",
+            "tagline": "\u26a0 Mid-tier supplement DTC \u00b7 zero Indeed footprint \u00b7 posting 80+ days stale",
+            "flags": [
+              {
+                "tone": "green",
+                "text": "\u2713 Comp + flex: Strong band, fully global-remote, direct CMO report \u2014 real exec-level role if real."
+              },
+              {
+                "tone": "red",
+                "text": "\u2717 Stale + invisible: 80+ days posted, zero Indeed footprint. Combination is a ghost-job fingerprint."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Category headwinds: DTC supplements is hyper-competitive with margin pressure and commoditized creative."
+              }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "CMO",
+            "ceo_name": "Not surfaced on Indeed company page",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CMO%22+%22Alpha+Lion%22",
+            "dd_checklist": [
+              "Is a CMO listed on LinkedIn and actively posting? Last post >90 days old = ghost-job confirmation",
+              "CMO tenure \u2014 has the CMO changed in the last 6 months? Turnover at the role you'd report to = flag",
+              "Recent reposts on LinkedIn / company careers page = role is still genuinely open"
+            ]
+          },
+          "credibility": {
+            "tone": "warn",
+            "note": "Flag \u2014 Verify CMO has recent LinkedIn activity and the role hasn't been quietly filled."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "Director of Growth Marketing, Remote\n\nRole Summary\n\nThe Director of Growth owns Alpha Lion's full growth engine, integrating paid media, creative, CRO, and influencer strategy into a single, high-performance system. This role is accountable for driving efficient new customer acquisition, improving contribution margins, and compounding long-term customer value through disciplined experimentation and precise capital allocation.\n\nYou will build and scale a predictable, high-leverage growth machine powered by world-class creative, rigorous testing, and decisive budget allocation.\n\nResponsibilities\n- Own and scale Alpha Lion's paid media, creative process, CRO, and influencer strategy as one integrated growth system.\n- Drive efficient customer acquisition by optimizing conversion rate, AOV, profit per visitor, and LTV:CAC.\n- Lead creative strategy and experimentation across ads, funnels, and offers.\n- Manage and allocate acquisition budgets with precision.\n- Build and operate a disciplined testing roadmap.\n- Partner with Brand, Data & Analytics, and E-commerce.\n- Maintain daily visibility into performance.\n\nWhat Success Looks Like\n- A scalable, predictable acquisition engine that delivers profitable growth.\n- Meaningful improvements in acquisition efficiency and contribution margins.\n- New funnels, offers, and traffic sources successfully launched and scaled.\n\nWho You Are\n- Full ownership of outcomes; urgency and discipline.\n- Think competitively; motivated to build category leadership.\n- Deeply analytical, data-driven, skeptical of assumptions.\n- Move fast, test relentlessly.\n- Think like an owner.\n\nExperience & Skills\n- Demonstrated success driving customer acquisition, paid media, or growth at scale.\n- Hands-on experience across paid media, CRO, and influencer marketing.\n- Proven ability to develop, test, and iterate on creative, offers, and funnels.\n- Deep comfort with performance data and metrics.\n- Experience managing meaningful media budgets.\n\nWhy Alpha Lion: High-growth brand in the middle of meaningful scale. Reports directly to the CMO.\n\nCompensation: Remote-first, open globally. Base $145,000 \u2013 $180,000 USD. Performance bonuses, growth incentives, benefits.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgep52tqpd5800-576d285e077c93aa",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aapyvfmt9bwq",
+      "title": "Director, Integrated Marketing Communications",
+      "company": "MAV Beauty",
+      "location": "Vaughan, ON",
+      "salary_text": "$140K\u2013$165K CAD + bonus",
+      "posted_at": "2026-04-08T00:00:00Z",
+      "score": {
+        "role_fit_score": 5.4,
+        "company_score": 3.9,
+        "blended_score": 4.7,
+        "decision": "skip",
+        "effort_level": "medium",
+        "roi_level": "low",
+        "rationale": {
+          "why_fits": [
+            "JD is heavily PR / earned / influencer / brand-comms. Your strength is performance marketing, CRO, DTC P&L \u2014 not earned-media strategy.",
+            "Comp midpoint ($152K CAD) sits below your $160K floor.",
+            "4 days on-site in Vaughan \u2014 limited flexibility."
+          ],
+          "company_intel": {
+            "industry": "Beauty CPG \u2014 haircare, personal care, beauty-led wellness",
+            "scale": "No Indeed company data \u00b7 Vaughan ON HQ \u00b7 4 brands (Marc Anthony True Professional, Cake Beauty, Renpure, Sky Organics)",
+            "leadership": "Post-restructuring leadership not in public sources",
+            "tagline": "\u2717 Beauty CPG portfolio \u00b7 filed CCAA creditor protection Jul 2023 \u00b7 post-restructuring rebuild",
+            "flags": [
+              {
+                "tone": "red",
+                "text": "\u2717 Recent CCAA filing: Canadian equivalent of Chapter 11. Post-distress rebuild, not a growth story."
+              },
+              {
+                "tone": "red",
+                "text": "\u2717 Underleveled comp: Director at $140\u2013165K CAD = Senior Manager market rate."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Brand equity remnant: Marc Anthony True Professional still has retail shelf and brand recognition \u2014 that's the only real positive."
+              }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "CMO",
+            "ceo_name": "Post-restructuring leadership not in public sources",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CMO%22+%22MAV+Beauty%22",
+            "dd_checklist": [
+              "CMO tenure relative to July 2023 CCAA filing \u2014 pre-restructuring holdovers signal higher risk",
+              "Ask about 12-month turnaround plan and what success looks like for comms specifically"
+            ]
+          },
+          "credibility": {
+            "tone": "bad",
+            "note": "Underleveled Director role at a post-restructuring company. Declining to pursue is directionally correct."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "MAV Beauty \u2014 Director, Integrated Marketing Communications\n\nMAV Beauty is a fast-growing global beauty company with a portfolio of high-performance brands across haircare, personal care, and beauty-led wellness. HQ Vaughan, Ontario. Portfolio: Marc Anthony True Professional, Cake Beauty, Renpure, Sky Organics. Supported by close partnerships with retail leaders in the US and Canada, and Amazon.\n\nThe Director, Integrated Marketing Communications is a senior marketing leader responsible for shaping how MAV Beauty's brands show up in culture, media, and the consumer conversation. This role owns the development and execution of integrated communication strategies across PR, influencer, social, content, and paid amplification, ensuring each brand's story is told with clarity, relevance, and impact.\n\nReports to: CMO.\n\nKey Responsibilities\n\nIntegrated Communications Strategy & Leadership\n- Own and evolve the integrated communications vision across the portfolio.\n- Develop communication frameworks that clarify brand positioning, campaign priorities, and channel roles.\n- Lead and develop a high-performing team spanning PR, influencer, social, content, and paid amplification.\n- Establish KPIs and measurement frameworks focused on awareness, engagement, relevance, and ROI.\n\nInfluencer & Creator Leadership\n- Oversee influencer strategy across paid and earned programs.\n- Build and maintain strong relationships with creators, talent agencies, and influencer partners.\n- Lead partner selection and contract negotiations.\n- Own influencer budget management and forecasting.\n\nPaid Media & Media Integration\n- Own paid media strategy across the portfolio.\n- Serve as strategic integrator for retailer media (Walmart Connect, Amazon Media).\n- Lead paid media strategy across upper-funnel channels (paid social, streaming/CTV).\n- Act as a true counterpart to media agencies.\n\nPR & Earned Media\n- Partner with brand teams and agency partners to define PR strategies.\n- Establish a scalable approach to earned influencer relations.\n- Oversee media relations execution.\n- Lead development of press events, influencer experiences, brand moments.\n\nContent, Social & Paid Amplification\n- Define and oversee social media strategy across platforms.\n- Guide platform-native content across organic and paid channels.\n\nQualifications\n- 8-10+ years in integrated marketing communications, ideally beauty/personal care/lifestyle.\n- Bachelor's degree in Marketing, Communications, or related; Master's preferred.\n- Proven leadership across influencer marketing, PR, social, content, paid media.\n- Experience managing teams, agencies, and multi-million-dollar budgets.\n- Highly analytical.\n\nLocation: 4 days on-site at 100 New Park Place in Vaughan, ON.\nCompensation: Base $140,000 - $165,000 CAD, plus annual target bonus.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-5dd91fcdf063f7c2",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa2rflgcvv7f",
+      "title": "Director of eCommerce",
+      "company": "Momofuku Goods",
+      "location": "Manhattan, NY",
+      "salary_text": "$150K\u2013$170K USD + bonus + stock",
+      "posted_at": "2026-03-30T00:00:00Z",
+      "score": {
+        "company_score": 8.3,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Premium pantry / specialty food CPG \u00b7 DTC + Amazon + retailer.com",
+            "scale": "Founded 2020 by David Chang & Momofuku Group \u00b7 VC-backed (Thrive Capital et al)",
+            "leadership": "CEO Marguerite Zabar Mariscal (Momofuku Group) \u00b7 David Chang founder",
+            "tagline": "\u2713 David Chang premium food CPG \u00b7 VC-backed \u00b7 strong momentum \u2014 location is the ONLY blocker",
+            "flags": [
+              {
+                "tone": "green",
+                "text": "\u2713 Premium franchise with real DTC momentum: growing SKU line, strong retail distribution, well-capitalized, category-defining brand, mature hiring team per JD."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Only blocker is location: if you'd relocate or could negotiate remote, this would score ~8.5 blended."
+              }
+            ]
+          },
+          "credibility": {
+            "tone": "bad",
+            "note": "Hard-fails location filter (NYC onsite)."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "Momofuku Goods \u2014 Director of eCommerce\n\nMomofuku Goods aims to redefine the American pantry by giving home cooks restaurant-grade essentials. Founded in 2020 by David Chang and the Momofuku team.\n\nThe Director of eCommerce owns the full digital P&L across DTC, Amazon, marketplaces, and retailer.com presence. Sets commercial strategy, investment priorities, and performance frameworks that drive profitable growth across digital channels.\n\nSalary: $150,000 - $170,000 annually + bonus + company stock options.\n\nResponsibilities\n\nDIGITAL P&L & COMMERCIAL STRATEGY\n- Own total digital P&L across DTC and marketplaces, including revenue, margin, trade investment, and contribution targets.\n- Define annual and quarterly growth plans by channel.\n- Establish guardrails for pricing, discounting, promotional cadence, margin thresholds.\n- Evaluate trade-offs between acquisition, retention, promotional lift, profitability.\n- Partner with Finance and BI.\n\nDIGITAL 4PS ARCHITECTURE\n- Own Product, Pricing, Promotions, Placement strategy across DTC and marketplaces.\n\nDTC STRATEGY & CUSTOMER EXPERIENCE\n- Define the DTC growth roadmap across merchandising, lifecycle, UX, retention.\n- Set conversion, AOV, and repeat revenue targets.\n- Approve experimentation priorities and CRO roadmap.\n\nAMAZON & MARKETPLACE STRATEGY\n- Own channel-level strategy and profitability across Amazon and retail marketplaces.\n- Define pricing, trade investment, and advertising guardrails.\n\nCROSS-FUNCTIONAL LEADERSHIP\n- Partner with VP, Paid Media & Measurement on acquisition strategy.\n- Align acquisition investment with channel contribution economics.\n\nTEAM LEADERSHIP\n- Lead Senior Manager, DTC & Customer Experience and Senior Manager, Amazon & Marketplaces.\n\nRequired\n- 8 years of eCommerce leadership.\n- Proven ownership of a multi-channel digital P&L.\n- DTC economics (conversion, AOV, LTV) and Amazon economics (ACOS, TACOS, Buy Box).\n- Pricing architecture and promotional frameworks.\n\nPreferred: Omnichannel CPG DTC scaling. Retailer.com optimization. Shopify, GA4, BI tools, Amazon Seller/Vendor Central. Digital merchandising, promotional strategy, lifecycle economics.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-990bf56c57a172d5",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa8xnz66gsyb",
+      "title": "Director, E-Commerce Growth & Marketplace Partnerships",
+      "company": "IPSY",
+      "location": "Remote US-only (16 states)",
+      "salary_text": "$130K\u2013$190K USD",
+      "posted_at": "2026-04-02T00:00:00Z",
+      "score": {
+        "company_score": 5.9,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Beauty subscription & personal care \u00b7 Glam Bag, BoxyCharm, Icon Box",
+            "scale": "Founded 2011 \u00b7 201\u2013500 employees \u00b7 Santa Monica HQ \u00b7 BFA Industries parent",
+            "leadership": "CEO Scott Gilbertson \u00b7 Indeed CEO approval 74%",
+            "tagline": "~ Beauty subscription \u00b7 CEO 74% approval but category in transition \u00b7 post-layoffs",
+            "flags": [
+              {
+                "tone": "green",
+                "text": "\u2713 Strong leadership signal: 74% CEO approval is well above healthy, interview experience EXCELLENT."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Category in transition: Subscription beauty under pressure from TikTok Shop/Shein. Revenue 'decline to state' on Indeed. Had public layoffs post-BFA merger (2023\u201324)."
+              }
+            ]
+          },
+          "credibility": {
+            "tone": "bad",
+            "note": "Hard-fails location (US-only remote, Canadians excluded)."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "IPSY \u2014 Director, E-Commerce Growth and Marketplace Partnerships\n\nIPSY is the beauty industry's most powerful platform (IPSY Original, IPSY Extra, IPSY Ultimate). Remote-first. US Remote states: AZ, CA, CT, FL, IL, KS, MA, MO, NC, NY, NJ, NV, OH, PA, TX, WA.\n\nAbout the Role\n\nLead the strategy and execution of marketplace growth for third-party partner brands across Amazon, TikTok Shop, and emerging e-commerce platforms. Operates as GM for partner brands, driving profitable revenue growth while coordinating marketing, merchandising, operations, sourcing, and logistics.\n\nReports to: Chief Business Development Officer. Remote from any of the 16 U.S. states. Heavy preference: LA area.\n\nWhat You'll Be Doing\n- Marketplace Growth & Revenue Ownership: Own revenue and profitability across Amazon, TikTok Shop, other third-party platforms.\n- Social Commerce & Creator Architecture: Architect TikTok Shop Affiliate strategy; Live Shopping funnels.\n- Brand Partnership Management: Act as GM for partner brands.\n- Marketplace Operations, Merchandising and Compliance: Own merchandising strategy; manage Brand Registry, IP protection, account health.\n- Marketing & Performance Optimization: Manage paid marketing across Amazon/TikTok Shop; monitor Share of Voice.\n- Inventory Planning & Forecasting.\n- Operational Leadership: Build scalable processes and operating frameworks.\n- 3PL & Logistics Optimization.\n- Strategic Growth Initiatives.\n\nRequirements\n- 10+ years in e-commerce, marketplace management, or digital commerce.\n- Deep Amazon marketplace operations and performance marketing experience.\n- Scaling brands on TikTok Shop or emerging social commerce.\n- Proven P&L / GM-style responsibilities.\n- Inventory planning, forecasting, supply chain coordination.\n- AI-driven personalization tools and marketplace analytics.\n\nCompensation: $130,000 - $190,000 USD, bonus, medical/dental/vision, 401(k), PTO, free IPSY Extra subscription.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-8845de00ccd1d857",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aax2sb2dzb2y",
+      "title": "Director of Integrated Marketing",
+      "company": "Sundays For Dogs",
+      "location": "Remote (US-only ~50 FTE)",
+      "salary_text": "Comp not disclosed",
+      "posted_at": "2026-02-09T00:00:00Z",
+      "score": {
+        "company_score": 5.8,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Premium pet food DTC \u00b7 air-dried, subscription model",
+            "scale": "~50 FTE \u00b7 Cleveland, OH HQ \u00b7 Founder-led \u00b7 Series A funded",
+            "leadership": "Founders Michael & Tory Waxman",
+            "tagline": "~ Founder-led pet food DTC \u00b7 ~50 FTE \u00b7 capital-intensive category at sub-scale",
+            "flags": [
+              {
+                "tone": "green",
+                "text": "\u2713 Mission-led DTC: Clean subscription model, loyal customer base, real product differentiation."
+              },
+              {
+                "tone": "yellow",
+                "text": "\u26a0 Small & opaque: 50-person team, no Indeed reviews, comp undisclosed, posting stale."
+              }
+            ]
+          },
+          "credibility": {
+            "tone": "bad",
+            "note": "Hard-fails location (likely US-only per JD), comp undisclosed, 70+ days stale."
+          }
+        }
+      },
+      "raw_payload": {
+        "description": "Sundays for Dogs \u2014 Director of Integrated Marketing\n\nAbout Sundays for Dogs\n\nFounder-led, direct-to-consumer brand reimagining pet food. Human-grade, air-dried food. Headquartered in Cleveland, Ohio, with a primarily remote team of ~50 full-time employees across the U.S. Quarterly in-person meetings. 100% DTC, subscription model at core.\n\nThe Role\n\nStrategic, hands-on Director of Integrated Marketing to develop and execute cohesive, multi-channel campaigns (digital, social, traditional, experiential) that drive brand awareness and business growth. Strategist and integrator leading cross-functional initiatives, managing marketing budgets, and analyzing data to optimize campaign performance. Oversees brand and product marketing, organic social, and GTM for major launches.\n\nReports to: CMO. Partners with Product, R&D, Operations, Creative Services, Growth, Customer Success.\n\nDay-to-day\n- Lead GTM: Define repeatable, cross-functional GTM framework.\n- Strategic briefs: Write and validate briefs aligning positioning, segments, messaging, creative, KPIs.\n- Integrated campaigns: Plan, execute, optimize omnichannel (performance, content, PR, social, email, retail).\n- Cross-functional leadership.\n- Measurement & optimization: KPI frameworks, dashboards, post-mortems.\n- Brand stewardship: On-brand messaging and creative consistency.\n- Budget & vendor management: Organic social, brand strategy, consumer insights, PR agencies.\n\nWe'd love to hear from you if you have\n- 7+ years marketing experience with 3+ years in a similar role.\n- Proven CPG experience (packaged food and/or pet care preferred).\n- Direct experience in DTC ecommerce and subscription businesses.\n- Strategic marketing briefs and GTM execution.\n- LTV/CAC models, cohort analysis, attribution.\n- Paid acquisition (Meta, Google, programmatic), email/CRM, content/social.\n\nBenefits: Unlimited PTO, equity program, 401k match, WFH stipend, medical/dental/vision (80% company-covered), free Sundays subscription, parental leave, PAWrental leave.\n\n\u2014 Cached from Indeed MCP on 2026-04-18 \u2014"
+      }
+    }
+  ]
+}

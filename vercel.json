@@ -1,0 +1,10 @@
+{
+  "alias": ["job-search-app-michaelxfan.vercel.app"],
+  "crons": [
+    {
+      "path": "/api/cron/weekly-refresh",
+      "schedule": "0 15 * * 6"
+    }
+  ]
+}
+

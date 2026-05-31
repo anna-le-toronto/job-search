@@ -1,0 +1,236 @@
+{
+  "source": "indeed",
+  "jobs": [
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-2a9bfe3e7b0b1ffe",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa249dwpykmq",
+      "title": "Director of Growth",
+      "company": "CSC Generation",
+      "location": "Remote US & Canada",
+      "salary_text": "$151K–$178K USD",
+      "posted_at": "2026-04-18T00:00:00Z",
+      "score": {
+        "role_fit_score": 8.3,
+        "company_score": 5.6,
+        "blended_score": 7.0,
+        "decision": "apply_week",
+        "effort_level": "low",
+        "roi_level": "medium",
+        "rationale": {
+          "why_fits": [
+            "JD asks for 'challenge stagnant assumptions, push testing cadence' — you lived this when you took RiseDesk from 0.3% to 0.9% CVR via 15 photoshoots and creative-led CRO.",
+            "'Cross-functional growth across brand / merch / site / paid / demand' — mirrors your in-house Meta + Google + Pinterest + TikTok ownership at 5.9 MER.",
+            "Reports directly to Chief Growth Officer, C-suite access, 'leadership opportunities across the portfolio' — clear VP path in 18–24 months."
+          ],
+          "company_intel": {
+            "industry": "Omnichannel retail holding co · acquires distressed brands & transforms via \"Genesis\" AI platform",
+            "scale": "Founded 2016 · 501–1,000 employees · $1B+ revenue (JD claim) · Merrillville, IN HQ",
+            "leadership": "Founder/CEO Justin Yoshimura · PE/infrastructure fund–backed",
+            "tagline": "⚠ $1B holdco across 13 brands (Sur La Table, Backcountry) — but Indeed shows 31% CEO approval, POOR interview experience, negative recommend-friend",
+            "flags": [
+              { "tone": "green", "text": "✓ Real scale: $1B+ revenue, 13 brands, fresh posting with named hiring manager, explicit Toronto-hybrid option." },
+              { "tone": "red", "text": "✗ Indeed sentiment is poor: CEO approval 31% · Interview experience rated POOR · Salary satisfaction 0/2 · Recommend-friend 1/4. Small samples but all directionally negative." },
+              { "tone": "yellow", "text": "⚠ Strategic risk: Acquiring-distressed-retail is capital- and turnaround-intensive. Sur La Table and Z Gallerie both came out of bankruptcy." }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "Chief Growth Officer",
+            "ceo_name": "Justin Yoshimura (founder, per company materials)",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Chief+Growth+Officer%22+%22CSC+Generation%22",
+            "dd_checklist": [
+              "Tenure >18 months = stable; <12 months = possible turnover flag (relevant given 31% CEO approval)",
+              "Recent LinkedIn activity confirms the role is genuinely filling",
+              "Prior holdco/portfolio-retail operator background is stronger than a pure consulting CGO",
+              "Warm-intro vectors: Rotman alumni or Bell / Greenhouse Juice connects at any of the 13 portfolio brands"
+            ]
+          },
+          "credibility": {
+            "tone": "good",
+            "note": "Clean — Posted today · tight comp band · named CGO · Toronto-eligible. The posting is legitimate; questions are about the company underneath."
+          }
+        }
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-1f355ad51279a401",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aayxk9x9j299",
+      "title": "Director of Growth Marketing",
+      "company": "Alphalion",
+      "location": "Remote (global)",
+      "salary_text": "$145K–$180K USD",
+      "posted_at": "2026-01-28T00:00:00Z",
+      "score": {
+        "role_fit_score": 6.9,
+        "company_score": 5.0,
+        "blended_score": 6.0,
+        "decision": "low_effort_rep",
+        "effort_level": "low",
+        "roi_level": "low",
+        "rationale": {
+          "why_fits": [
+            "'Paid + CRO + influencer + creative as one integrated system' — this IS the RiseDesk playbook (Meta/Google/Pinterest/TikTok + 120 videos/month, 50M+ views).",
+            "Health/wellness DTC is rubric-perfect industry fit.",
+            "LTV:CAC + contribution margin discipline aligns with your 392% budget scale at 5.9 MER."
+          ],
+          "company_intel": {
+            "industry": "Sports nutrition & supplements DTC",
+            "scale": "Private · no Indeed company data (no employee count, no reviews, no CEO data)",
+            "leadership": "CMO exists (role reports to them); CEO not publicly surfaced",
+            "tagline": "⚠ Mid-tier supplement DTC · zero Indeed footprint · posting 80+ days stale",
+            "flags": [
+              { "tone": "green", "text": "✓ Comp + flex: Strong band, fully global-remote, direct CMO report — real exec-level role if real." },
+              { "tone": "red", "text": "✗ Stale + invisible: 80+ days posted, zero Indeed footprint. Combination is a ghost-job fingerprint." },
+              { "tone": "yellow", "text": "⚠ Category headwinds: DTC supplements is hyper-competitive with margin pressure and commoditized creative." }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "CMO",
+            "ceo_name": "Not surfaced on Indeed company page",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CMO%22+%22Alpha+Lion%22",
+            "dd_checklist": [
+              "Is a CMO listed on LinkedIn and actively posting? Last post >90 days old = ghost-job confirmation",
+              "CMO tenure — has the CMO changed in the last 6 months? Turnover at the role you'd report to = flag",
+              "Recent reposts on LinkedIn / company careers page = role is still genuinely open"
+            ]
+          },
+          "credibility": {
+            "tone": "warn",
+            "note": "Flag — Verify CMO has recent LinkedIn activity and the role hasn't been quietly filled."
+          }
+        }
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgep52tqpd5800-576d285e077c93aa",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aapyvfmt9bwq",
+      "title": "Director, Integrated Marketing Communications",
+      "company": "MAV Beauty",
+      "location": "Vaughan, ON",
+      "salary_text": "$140K–$165K CAD + bonus",
+      "posted_at": "2026-04-08T00:00:00Z",
+      "score": {
+        "role_fit_score": 5.4,
+        "company_score": 3.9,
+        "blended_score": 4.7,
+        "decision": "skip",
+        "effort_level": "medium",
+        "roi_level": "low",
+        "rationale": {
+          "why_fits": [
+            "JD is heavily PR / earned / influencer / brand-comms. Your strength is performance marketing, CRO, DTC P&L — not earned-media strategy.",
+            "Comp midpoint ($152K CAD) sits below your $160K floor.",
+            "4 days on-site in Vaughan — limited flexibility."
+          ],
+          "company_intel": {
+            "industry": "Beauty CPG — haircare, personal care, beauty-led wellness",
+            "scale": "No Indeed company data · Vaughan ON HQ · 4 brands (Marc Anthony True Professional, Cake Beauty, Renpure, Sky Organics)",
+            "leadership": "Post-restructuring leadership not in public sources",
+            "tagline": "✗ Beauty CPG portfolio · filed CCAA creditor protection Jul 2023 · post-restructuring rebuild",
+            "flags": [
+              { "tone": "red", "text": "✗ Recent CCAA filing: Canadian equivalent of Chapter 11. Post-distress rebuild, not a growth story." },
+              { "tone": "red", "text": "✗ Underleveled comp: Director at $140–165K CAD = Senior Manager market rate." },
+              { "tone": "yellow", "text": "⚠ Brand equity remnant: Marc Anthony True Professional still has retail shelf and brand recognition — that's the only real positive." }
+            ]
+          },
+          "hiring_manager": {
+            "reports_to": "CMO",
+            "ceo_name": "Post-restructuring leadership not in public sources",
+            "linkedin_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CMO%22+%22MAV+Beauty%22",
+            "dd_checklist": [
+              "CMO tenure relative to July 2023 CCAA filing — pre-restructuring holdovers signal higher risk",
+              "Ask about 12-month turnaround plan and what success looks like for comms specifically"
+            ]
+          },
+          "credibility": {
+            "tone": "bad",
+            "note": "Underleveled Director role at a post-restructuring company. Declining to pursue is directionally correct."
+          }
+        }
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-5dd91fcdf063f7c2",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa2rflgcvv7f",
+      "title": "Director of eCommerce",
+      "company": "Momofuku Goods",
+      "location": "Manhattan, NY",
+      "salary_text": "$150K–$170K USD + bonus + stock",
+      "posted_at": "2026-03-30T00:00:00Z",
+      "score": {
+        "company_score": 8.3,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Premium pantry / specialty food CPG · DTC + Amazon + retailer.com",
+            "scale": "Founded 2020 by David Chang & Momofuku Group · VC-backed (Thrive Capital et al)",
+            "leadership": "CEO Marguerite Zabar Mariscal (Momofuku Group) · David Chang founder",
+            "tagline": "✓ David Chang premium food CPG · VC-backed · strong momentum — location is the ONLY blocker",
+            "flags": [
+              { "tone": "green", "text": "✓ Premium franchise with real DTC momentum: growing SKU line, strong retail distribution, well-capitalized, category-defining brand, mature hiring team per JD." },
+              { "tone": "yellow", "text": "⚠ Only blocker is location: if you'd relocate or could negotiate remote, this would score ~8.5 blended." }
+            ]
+          },
+          "credibility": { "tone": "bad", "note": "Hard-fails location filter (NYC onsite)." }
+        }
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-990bf56c57a172d5",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aa8xnz66gsyb",
+      "title": "Director, E-Commerce Growth & Marketplace Partnerships",
+      "company": "IPSY",
+      "location": "Remote US-only (16 states)",
+      "salary_text": "$130K–$190K USD",
+      "posted_at": "2026-04-02T00:00:00Z",
+      "score": {
+        "company_score": 5.9,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Beauty subscription & personal care · Glam Bag, BoxyCharm, Icon Box",
+            "scale": "Founded 2011 · 201–500 employees · Santa Monica HQ · BFA Industries parent",
+            "leadership": "CEO Scott Gilbertson · Indeed CEO approval 74%",
+            "tagline": "~ Beauty subscription · CEO 74% approval but category in transition · post-layoffs",
+            "flags": [
+              { "tone": "green", "text": "✓ Strong leadership signal: 74% CEO approval is well above healthy, interview experience EXCELLENT." },
+              { "tone": "yellow", "text": "⚠ Category in transition: Subscription beauty under pressure from TikTok Shop/Shein. Revenue 'decline to state' on Indeed. Had public layoffs post-BFA merger (2023–24)." }
+            ]
+          },
+          "credibility": { "tone": "bad", "note": "Hard-fails location (US-only remote, Canadians excluded)." }
+        }
+      }
+    },
+    {
+      "external_job_id": "5-cmh1-0-1jmgeq6gkrlkq800-8845de00ccd1d857",
+      "source": "indeed",
+      "source_url": "https://to.indeed.com/aax2sb2dzb2y",
+      "title": "Director of Integrated Marketing",
+      "company": "Sundays For Dogs",
+      "location": "Remote (US-only ~50 FTE)",
+      "salary_text": "Comp not disclosed",
+      "posted_at": "2026-02-09T00:00:00Z",
+      "score": {
+        "company_score": 5.8,
+        "decision": "skip",
+        "rationale": {
+          "company_intel": {
+            "industry": "Premium pet food DTC · air-dried, subscription model",
+            "scale": "~50 FTE · Cleveland, OH HQ · Founder-led · Series A funded",
+            "leadership": "Founders Michael & Tory Waxman",
+            "tagline": "~ Founder-led pet food DTC · ~50 FTE · capital-intensive category at sub-scale",
+            "flags": [
+              { "tone": "green", "text": "✓ Mission-led DTC: Clean subscription model, loyal customer base, real product differentiation." },
+              { "tone": "yellow", "text": "⚠ Small & opaque: 50-person team, no Indeed reviews, comp undisclosed, posting stale." }
+            ]
+          },
+          "credibility": { "tone": "bad", "note": "Hard-fails location (likely US-only per JD), comp undisclosed, 70+ days stale." }
+        }
+      }
+    }
+  ]
+}

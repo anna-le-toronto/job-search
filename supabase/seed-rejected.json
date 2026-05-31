@@ -1,0 +1,95 @@
+{
+  "source": "indeed",
+  "jobs": [
+    {
+      "title": "Director, Digital Marketing",
+      "company": "Cologix",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "B2B data center · industry mismatch" } }
+      }
+    },
+    {
+      "title": "Director of Marketing, HSA",
+      "company": "Health-E Commerce",
+      "location": "Dallas, TX",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Dallas onsite" } }
+      }
+    },
+    {
+      "title": "Director of Lifecycle Marketing",
+      "company": "Truly Free",
+      "location": "Traverse City, MI",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "$110–130K USD · onsite" } }
+      }
+    },
+    {
+      "title": "Director, Insights & Analytics",
+      "company": "Canada Goose",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Analytics specialist — filter #4" } }
+      }
+    },
+    {
+      "title": "Director, Marketing Strategy",
+      "company": "TRADER Corporation",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Auto marketplace · weak consumer DTC fit" } }
+      }
+    },
+    {
+      "title": "Head of Marketing",
+      "company": "Jobscan",
+      "location": "Los Angeles, CA",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "$100–165K USD · LA onsite" } }
+      }
+    },
+    {
+      "title": "Head of Marketing",
+      "company": "Robert Half",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Staffing-agency posting" } }
+      }
+    },
+    {
+      "title": "Senior Google Ads & Paid Media Manager",
+      "company": "Consultus Digital",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "$105–120K CAD · Manager title" } }
+      }
+    },
+    {
+      "title": "Director Communications, Marketing & Engagement",
+      "company": "Touchstone Institute",
+      "location": "Toronto, ON",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Non-profit · weak fit" } }
+      }
+    },
+    {
+      "title": "Brand Marketing Director",
+      "company": "BBC International",
+      "location": "Remote",
+      "score": {
+        "decision": "skip",
+        "rationale": { "credibility": { "tone": "bad", "note": "Footwear · comp undisclosed · narrow brand" } }
+      }
+    }
+  ]
+}

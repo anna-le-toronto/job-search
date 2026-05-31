@@ -1,0 +1,408 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global scroll behavior ─────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Hide scrollbar (used for horizontal nav scroll on mobile) ──────────── */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   DESIGN TOKENS — Rorra System
+   Source of truth for all design decisions in this app.
+   Consumed by tailwind.config.ts (color tokens) and directly by non-Tailwind
+   contexts (Recharts, native selects, inline styles).
+
+   10 Laws:
+   1. One blue — #3863f6 is the only action color. Nothing competes.
+   2. White cards on gray canvas. Always.
+   3. Pills everywhere — CTAs, filters, badges = border-radius: 9999px.
+   4. Breathing room is structural — 50px section padding is minimum.
+   5. Navy = authority — #0a102a fills only hero and footer.
+   6. No shadows as borders — borders define, shadows float.
+   7. Instrument Sans, nothing else.
+   8. Uppercase only at 12px and below.
+   9. Hover = color, not movement.
+   10. Leave it out.
+───────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── Canvas & Surfaces ─────────────────────────────────────────────────── */
+  --bg:        #f4f4f4;   /* Page canvas — always the outermost background */
+  --panel:     #ffffff;   /* Card surfaces, nav capsule, modals */
+  --panel-2:   #f4f4f4;   /* Subtle fills inside panels, hover fills, FAQ bg */
+  --panel-3:   #eeeeee;   /* Chip backgrounds, skeleton loaders, thumbnails */
+
+  /* ── Text ──────────────────────────────────────────────────────────────── */
+  --fg:        #0a102a;   /* Primary — dark navy */
+  --muted:     #7a8199;   /* Secondary — cool navy-tinted gray */
+
+  /* ── Structure ─────────────────────────────────────────────────────────── */
+  --line:      #e8e8e8;   /* Borders, hairline dividers, table rows */
+
+  /* ── Primary Action (ONE blue — used exclusively for interactive states) ─ */
+  --accent:         #3863f6;  /* CTA buttons, active states, links, icon tint */
+  --accent-hover:   #3c6ae0;  /* CTA hover — ~10% darker */
+  --accent-subtle:  #e8effe;  /* Selected radio cards, KPI banners */
+
+  /* ── Authority Fill (hero block + footer only — not mid-page) ─────────── */
+  --brand:     #0a102a;   /* Filled sections: hero, footer */
+
+  /* ── Semantic Status ───────────────────────────────────────────────────── */
+  --good:         #1a7a4a;
+  --good-subtle:  #e8f2ec;
+  --mid:          #b87000;
+  --mid-subtle:   #fdf6e8;
+  --bad:          #c44040;
+  --bad-subtle:   #fce8e8;
+
+  /* ── Spacing Scale (8px base) ──────────────────────────────────────────── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-7:   28px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-14:  56px;
+  --space-20:  80px;
+  --space-24:  96px;
+
+  /* ── Border Radius ─────────────────────────────────────────────────────── */
+  --radius-sm:   6px;      /* Small chips, badges */
+  --radius-md:   12px;     /* Accordion rows, small cards */
+  --radius-lg:   16px;     /* Standard cards — job cards, stat tiles */
+  --radius-xl:   20px;     /* Feature cards */
+  --radius-2xl:  24px;     /* Hero block, large panels */
+  --radius-full: 9999px;   /* Pills — all CTAs, nav capsule, filter chips */
+
+  /* ── Shadows ───────────────────────────────────────────────────────────── */
+  --shadow-card:   0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-float:  0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-modal:  0 8px 32px rgba(0, 0, 0, 0.12);
+
+  /* ── Typography ────────────────────────────────────────────────────────── */
+  --text-2xs:  0.625rem;   /* 10px — micro labels */
+  --text-xs:   0.75rem;    /* 12px — pill labels, timestamps */
+  --text-sm:   0.8125rem;  /* 13px — secondary body */
+  --text-base: 0.875rem;   /* 14px — primary body (app default) */
+  --text-md:   1rem;       /* 16px — CTA labels */
+  --text-lg:   1.25rem;    /* 20px — small subheads */
+  --text-xl:   1.5rem;     /* 24px — section subheads */
+  --text-2xl:  1.75rem;    /* 28px — section heads md+ */
+  --text-3xl:  2.125rem;   /* 34px — page title */
+  --text-4xl:  2.5rem;     /* 40px — hero headline */
+
+  --weight-normal:   400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.4;
+  --leading-relaxed: 1.6;
+
+  --tracking-normal:  0;
+  --tracking-wide:    0.08em;
+  --tracking-wider:   0.12em;
+  --tracking-widest:  0.14em;
+
+  /* ── Container widths ──────────────────────────────────────────────────── */
+  --container-sm:   640px;
+  --container-md:   768px;
+  --container-lg:   1024px;
+  --container-xl:   1280px;
+  --container-page: 1312px;  /* App max */
+
+  /* ── Interaction timing ────────────────────────────────────────────────── */
+  --duration-instant: 100ms;   /* Button press, checkbox */
+  --duration-fast:    150ms;   /* Color, border — default hover */
+  --duration-normal:  200ms;   /* Accordion, dropdown */
+  --duration-slow:    300ms;   /* Drawer, card expand */
+  --duration-reveal:  500ms;   /* Scroll-triggered fade */
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BASE STYLES
+───────────────────────────────────────────────────────────────────────────── */
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), "Instrument Sans", system-ui, -apple-system, sans-serif;
+  font-size: var(--text-base);   /* 14px */
+  line-height: var(--leading-relaxed);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   LAYOUT UTILITIES
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Page container — max-width + horizontal padding */
+.page-container {
+  width: 100%;
+  max-width: var(--container-page);
+  margin-inline: auto;
+  padding-inline: var(--space-4);   /* 16px on mobile */
+}
+@media (min-width: 768px) {
+  .page-container {
+    padding-inline: var(--space-10);  /* 40px on md+ */
+  }
+}
+
+/* Section vertical rhythm */
+.section {
+  padding-block: var(--space-12) var(--space-14);   /* 48px / 56px */
+}
+.section-sell {
+  padding-block: var(--space-12) var(--space-20);   /* 48px / 80px — extra breath */
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   CARD VARIANTS
+   Usage: apply the class that matches the card's role, never invent ad-hoc
+   padding or radius values.
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Stat tile — small data cell (summary stats, KPIs) */
+.card-stat {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);      /* 16px */
+  box-shadow: var(--shadow-card);
+  padding: var(--space-2) var(--space-3);   /* 8px 12px — mobile */
+}
+@media (min-width: 768px) {
+  .card-stat {
+    padding: var(--space-2) var(--space-4);  /* 8px 16px */
+  }
+}
+
+/* Content card — job cards, feature cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);      /* 16px */
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4);              /* 16px mobile */
+}
+@media (min-width: 768px) {
+  .card {
+    padding: var(--space-5);            /* 20px md+ */
+  }
+}
+
+/* Large section card — hero brand block, large panels */
+.card-lg {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-2xl);     /* 24px */
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4) var(--space-6);   /* 16px 24px mobile */
+}
+@media (min-width: 768px) {
+  .card-lg {
+    padding: var(--space-7) var(--space-9);   /* 28px 36px md+ */
+  }
+}
+
+/* Brand block — hero dark navy filled block */
+.card-brand {
+  background: var(--brand);
+  border-radius: var(--radius-2xl);     /* 24px — so page bg peeks through */
+  color: #ffffff;
+  padding: var(--space-5) var(--space-6);
+}
+@media (min-width: 768px) {
+  .card-brand {
+    padding: var(--space-8) var(--space-10);
+  }
+}
+
+/* Selected card state — for radio card groups */
+.card-selected {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 1px rgba(56, 99, 246, 0.15);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   BUTTON VARIANTS
+   All buttons are full pill (border-radius: 9999px). No exceptions.
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Primary CTA — filled blue pill */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #ffffff;
+  border-radius: var(--radius-full);
+  border: none;
+  padding: var(--space-2) var(--space-5);   /* 8px 20px */
+  font-size: var(--text-md);    /* 16px */
+  font-weight: var(--weight-medium);
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--duration-fast) ease;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+/* Ghost pill — outlined, no fill */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--fg);
+  border-radius: var(--radius-full);
+  border: 1.5px solid rgba(10, 16, 42, 0.14);
+  padding: calc(var(--space-2) - 1.5px) calc(var(--space-5) - 1.5px);
+  font-size: var(--text-xs);    /* 13px */
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+  transition: background var(--duration-fast) ease;
+  text-decoration: none;
+}
+.btn-ghost:hover {
+  background: var(--panel-2);
+}
+
+/* Small badge-pill — for status labels, "Today", "Before Applying" */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  font-size: var(--text-xs);   /* 12px */
+  font-weight: var(--weight-medium);
+  line-height: 1.4;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   TYPOGRAPHY UTILITIES
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Eyebrow label — uppercase small tracking, used above section headings */
+.eyebrow {
+  font-size: var(--text-2xs);          /* 10px */
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-wider);  /* 0.12em */
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Section headline */
+.heading-section {
+  font-size: var(--text-xl);           /* 24px */
+  font-weight: var(--weight-semibold);
+  color: var(--fg);
+  line-height: var(--leading-snug);
+}
+@media (min-width: 768px) {
+  .heading-section {
+    font-size: var(--text-2xl);        /* 28px */
+  }
+}
+
+/* Data number — large KPI display */
+.num-kpi {
+  font-size: var(--text-xl);           /* 24px */
+  font-weight: var(--weight-bold);
+  line-height: 1;
+}
+@media (min-width: 768px) {
+  .num-kpi {
+    font-size: var(--text-2xl);        /* 28px */
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   INTERACTIVE ELEMENT RESETS
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Native select — pill styled */
+select {
+  appearance: none;
+  background-color: var(--panel-3);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-full);
+  padding: 5px 10px;
+  font-size: var(--text-xs);   /* 12px */
+  font-family: inherit;
+  cursor: pointer;
+  transition: border-color var(--duration-fast) ease;
+}
+select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-color: var(--accent);
+}
+
+/* Focus ring — accessible, uses accent */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Details/summary — components draw their own chevron */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   HOVER RULES (global enforcement)
+   Cards: border-color change only — no translate, no scale, no shadow change.
+   Buttons: background darkens — no other change.
+───────────────────────────────────────────────────────────────────────────── */
+
+/* Card hover — border warms, nothing moves */
+.card:hover,
+.card-stat:hover {
+  border-color: #d0d0d0;
+  transition: border-color var(--duration-fast) ease;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SCROLLBAR — minimal, matching palette
+───────────────────────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--panel-2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
