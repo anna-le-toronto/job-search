@@ -1,5 +1,5 @@
 import "server-only";
-import nodemailer from "nodemailer";
+import { Resend } from "resend";
 import { USER_PROFILE } from "@/lib/user-profile";
 
 export const RECIPIENT = USER_PROFILE.recipientEmail;
@@ -13,21 +13,19 @@ export interface SendEmailOpts {
 }
 
 export async function sendAlert(opts: SendEmailOpts): Promise<{ id: string }> {
-  const gmailUser = process.env.GMAIL_USER ?? USER_PROFILE.recipientEmail;
-  const gmailPass = process.env.GMAIL_APP_PASSWORD;
-  if (!gmailPass) throw new Error("GMAIL_APP_PASSWORD is not set");
-  const transporter = nodemailer.createTransport({
-    service: "gmail",
-    auth: { user: gmailUser, pass: gmailPass },
-  });
-  await transporter.sendMail({
-    from: `"Job Search Alerts" <${gmailUser}>`,
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) throw new Error("RESEND_API_KEY is not set");
+  const resend = new Resend(apiKey);
+  const from = process.env.RESEND_FROM_EMAIL ?? "Job Search Alerts <onboarding@resend.dev>";
+  const { data, error } = await resend.emails.send({
+    from,
     to: RECIPIENT,
     subject: opts.subject,
     html: opts.html,
     text: opts.text,
   });
-  return { id: "" };
+  if (error) throw new Error(error.message);
+  return { id: data?.id ?? "" };
 }
 
 // ── HTML email template ───────────────────────────────────────────────────────
