@@ -10,29 +10,29 @@
 export const USER_PROFILE = {
   // ── Identity ──────────────────────────────────────────────────────────────
   /** Your full name — used in advisor AI prompts */
-  name: "Your Name",
+  name: "Anna Le Nguyen",
 
   /** Your current job title */
-  currentRole: "Your Current Role",
+  currentRole: "Marketing Specialist",
 
   /** Your current employer */
-  currentCompany: "Your Current Company",
+  currentCompany: "Greenhouse Juice Co.",
 
   /** One-line description of your company (used in AI context) */
-  companyDescription: "~$XXM revenue, industry, city",
+  companyDescription: "Consumer CPG brand, Toronto — organic juice & wellness products",
 
   /** Your location */
-  location: "Your City",
+  location: "Toronto, ON",
 
   // ── Job Search ────────────────────────────────────────────────────────────
   /** The level/function of roles you're targeting */
-  targetRoles: "Director/VP-level [function] roles",
+  targetRoles: "Marketing Specialist / Digital Marketing Manager / Content Strategist roles",
 
   /** Salary range you're targeting (used in comp advisor) */
-  salaryRange: "$XXX,000–$XXX,000+ [currency]",
+  salaryRange: "$55,000–$85,000+ CAD",
 
   /** Your base comp target and variable expectations (used in comp advisor) */
-  compTarget: "$XXX,000–$XXX,000 base, meaningful variable comp",
+  compTarget: "$55,000–$85,000 base, open to performance bonus",
 
   // ── Background (used verbatim in AI prompts) ──────────────────────────────
   /**
@@ -47,10 +47,12 @@ export const USER_PROFILE = {
    * - Keep it under 150 words
    */
   backgroundBullets: `
-- Current: [Your Role] at [Your Company] ([brief description])
-- Previous: [Prior role] at [Prior company]; [Prior role] at [Prior company]
-- Strengths: [Skill 1], [Skill 2], [Skill 3]
-- Domain expertise: [Industry/vertical you know best]
+- Current: Marketing Specialist at Greenhouse Juice Co. (Toronto CPG brand); drove 31% ROAS improvement, $135K+ GMV in 6 months via TikTok Shop, Meta Ads, Google Ads
+- Previous: Email Marketing Specialist at Plus10 Technical Recruiters — 2,000+ emails/month, 28%→35% open rate lift; Marketing Intern at Rise Desk — 120+ videos/month, 50M+ views, 164% website conversion lift
+- Creator: @FeminineFounder & @CanadianTechGirls — 40K+ followers, 800K+ reach, 567K+ organic views via short-form content and AI-assisted workflows
+- Strengths: short-form video (TikTok/Reels), paid social (Meta/Google/TikTok Ads), email marketing, content strategy, audience growth
+- Domain expertise: DTC/CPG brands, creator-led marketing, digital performance, financial literacy content
+- Education: BCom Human Resource Management, York University; Google Digital Marketing & E-Commerce Certificate (2025)
 `.trim(),
 
   // ── Email ─────────────────────────────────────────────────────────────────
@@ -58,5 +60,5 @@ export const USER_PROFILE = {
    * The email address that receives weekly digest alerts.
    * Can also be set via RECIPIENT_EMAIL env var (env var takes precedence).
    */
-  recipientEmail: process.env.RECIPIENT_EMAIL ?? "your@email.com",
+  recipientEmail: process.env.RECIPIENT_EMAIL ?? "anna.nguyen890@outlook.com",
 };
